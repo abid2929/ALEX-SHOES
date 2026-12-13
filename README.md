@@ -16,6 +16,8 @@ Premium men's sneaker shop for Bangladesh: Jordan, Nike Dunk, Air Force 1, Air M
 
 ![Home page sections](media/2-sections-pc.jpg)
 
+![Product page](media/4-product.jpg)
+
 ![Phone: English and Bangla](media/3-phone.jpg)
 
 > This repository is a view-only demo. It holds a static copy of the storefront only. It does not include the site's source code or admin panel.

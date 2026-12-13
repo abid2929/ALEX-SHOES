@@ -674,3 +674,19 @@ body.ax .dzf .axl small,body.ax .drawer .axl small{color:#111}
 @media (max-width:760px){.ax-intro-l h2{font-size:26px!important;line-height:1.2!important;font-weight:600!important}.ax-promo-a::after{background:linear-gradient(0deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.1) 100%)!important}}
 @media (min-width:761px){html body.ax .ax-intro-r .axh-tx.wrap{padding-left:84px!important;padding-right:84px!important}.ax-intro-r .axh-ar{width:40px!important;height:40px!important;opacity:.85}.ax-intro-r .axh-l{left:16px!important}.ax-intro-r .axh-r{right:16px!important}.ax-intro-l{justify-content:space-between}}
 html body.ax .pills.only-m a{background:#1d1d1d!important;color:#fff!important;border:1px solid #333!important}html body.ax .pills.only-m a.on,html body.ax .pills.only-m a[aria-current]{background:#E31B23!important;border-color:#E31B23!important}
+/* v1.4.0 studio product photos: calm cards */
+html body.ax .pc-img{background:#F3F3F1!important;border:0!important;border-radius:4px!important;overflow:hidden}
+html body.ax .pc-img img{object-fit:contain!important;background:#F3F3F1!important;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+html body.ax .pc:hover .pc-img img{transform:scale(1.05)}
+html body.ax .pc{border:0!important;box-shadow:none!important;background:transparent!important}
+html body.ax .pc:hover{transform:none!important;box-shadow:none!important}
+html body.ax .pc-sw{display:none!important}
+html body.ax .pc-n{font-size:15px!important;font-weight:500!important;color:#111!important;margin-top:4px}
+html body.ax .pc-cat{letter-spacing:.12em!important;color:#8a8a8a!important}
+html body.ax .pc-p{font-size:16px!important}
+@media(hover:hover){html body.ax .pc-wl{opacity:0;transition:opacity .25s}html body.ax .pc:hover .pc-wl{opacity:1}}
+html body.ax .pi-g img,html body.ax .pi-main img,html body.ax .pi-th img{background:#F3F3F1!important;object-fit:contain!important}
+html body.ax .gal-main,html body.ax .gm,html body.ax .gal img{background:#F3F3F1!important;border-radius:4px!important}
+html body.ax .gm img{object-fit:contain!important}
+html body.ax .gal-th img{object-fit:contain!important;background:#F3F3F1!important}
+@media(min-width:761px){html body.ax main .ax-s,html body.ax main .ax-cards,html body.ax main .ax-brands{margin-top:clamp(64px,6vw,104px)!important}}
