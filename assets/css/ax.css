@@ -816,3 +816,4 @@ html body.ax .ax-promo-a::after{display:none!important}
 }
 @media(min-width:761px){html[lang] body.ax .ax-promo-t b{font-size:clamp(44px,4.6vw,88px)!important;line-height:.92!important}html body.ax main .axh .hs-s img{object-position:center 30%}}
 @media(max-width:760px){html body.ax .ax-promo-a{aspect-ratio:auto!important}html body.ax main .axh .hs-s img{object-position:center 22%}}
+
