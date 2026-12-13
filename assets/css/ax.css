@@ -787,3 +787,32 @@ html[lang=bn] body.ax main .axh .axh-h,html[lang=bn] body.ax .ax-promo-t b{font-
 html[lang] body.ax main .axh .axh-h,html[lang] body.ax .ax-tc b,html[lang] body.ax .ax-bt b,html[lang] body.ax .ax-sh.ax-sh2 h2,html[lang] body.ax .ax-mq a,html[lang] body.ax .axl b,html[lang] body.ax .axl small{font-weight:400!important}
 html[lang=bn] body.ax .ax-promo-t b{font-synthesis:none}
 html[lang] body.ax .lh h1{font-family:var(--disp)!important;font-weight:400!important;font-size:clamp(40px,5vw,76px)!important;line-height:.95!important;letter-spacing:.005em!important;text-transform:uppercase!important}
+/* v1.5.1 banners: text beside the photo, never over it */
+html body.ax main .axh .hs-s{display:block}
+html body.ax main .axh-sh{display:none!important}
+html body.ax main .axh .hs-s{background:#111}
+@media(min-width:761px){
+ html body.ax main .axh .hs-s img{position:absolute!important;left:auto!important;right:0!important;top:0!important;width:62%!important;height:100%!important}
+ html body.ax main .axh-tx.wrap{position:absolute!important;left:0!important;top:0!important;bottom:0!important;right:auto!important;width:38%!important;margin:0!important;justify-content:center!important;padding:0 clamp(24px,3.4vw,64px)!important;background:#111}
+ html body.ax main .axh-h{font-size:clamp(52px,5.6vw,108px)!important}
+ html body.ax main .axh .hs-dots{left:clamp(24px,3.4vw,64px)!important;right:auto!important;bottom:40px!important}
+ html body.ax .ax-promo-a{display:grid!important;grid-template-columns:38% 62%;background:#111;min-height:0!important;height:clamp(380px,36vw,560px)!important}
+ html body.ax .ax-promo-a picture{grid-column:2;grid-row:1;position:relative!important;inset:auto!important;height:100%;overflow:hidden}
+ html body.ax .ax-promo-a picture img{position:static!important;width:100%!important;height:100%!important;object-fit:cover}
+ html body.ax .ax-promo-t.wrap{grid-column:1;grid-row:1;position:relative!important;inset:auto!important;width:auto!important;max-width:none!important;margin:0!important;padding:0 clamp(24px,3.4vw,64px)!important;display:flex!important;flex-direction:column;justify-content:center;align-items:flex-start}
+ html body.ax .ax-promo-t b{font-size:clamp(56px,6vw,112px)!important}
+}
+html body.ax .ax-promo-a::after{display:none!important}
+@media(max-width:760px){
+ html body.ax main .axh-in{height:auto!important;aspect-ratio:auto!important}
+ html body.ax main .axh .hs-s{position:absolute;inset:0}
+ html body.ax main .axh .hs-s.on{position:relative}
+ html body.ax main .axh .hs-s img{position:relative!important;display:block;width:100%!important;height:56vw!important;min-height:220px;inset:auto!important}
+ html body.ax main .axh-tx.wrap{position:relative!important;inset:auto!important;background:#111;padding:22px 20px 52px!important;width:auto!important;height:auto!important}
+ html body.ax main .axh .hs-dots{bottom:22px!important}
+ html body.ax .ax-promo-a{display:block!important;background:#111;height:auto!important;min-height:0!important}
+ html body.ax .ax-promo-a picture,html body.ax .ax-promo-a picture img{position:relative!important;inset:auto!important;display:block;width:100%!important;height:auto!important;aspect-ratio:16/11;object-fit:cover}
+ html body.ax .ax-promo-t.wrap{position:relative!important;inset:auto!important;padding:24px 20px 30px!important;background:#111}
+}
+@media(min-width:761px){html[lang] body.ax .ax-promo-t b{font-size:clamp(44px,4.6vw,88px)!important;line-height:.92!important}html body.ax main .axh .hs-s img{object-position:center 30%}}
+@media(max-width:760px){html body.ax .ax-promo-a{aspect-ratio:auto!important}html body.ax main .axh .hs-s img{object-position:center 22%}}
