@@ -287,11 +287,11 @@ html[lang=en] body.ax .ax-sh p{font-family:'Outfit',sans-serif;font-size:15px;co
 
 /* =====================================================================
    v1.2.0 RED + WHITE (owner: "like Bata / Apex"). Overrides everything above.
-   Red #E31B23 brand, ink #111, white page, #F5F5F5 product panels.
+   Red #19110B brand, ink #111, white page, #F5F5F5 product panels.
    One clean sans (Jost) for all Latin text, bold headings, no serif, no stitch.
    ===================================================================== */
-:root{--red:#E31B23;--red-d:#B9141B;--red-t:#FDECEC;--ink:#111;--mut:#666;--stone:#F5F5F5;--line:#E6E6E6;
-  --cog:#E31B23;--cog2:#E31B23;--ox:#E31B23;--rd:#E31B23;--g:#E31B23;--g2:#B9141B;--nv:#111;--acc:#111;--dk:#111;--soft:#F5F5F5}
+:root{--red:#19110B;--red-d:#000;--red-t:#F6F5F3;--ink:#111;--mut:#666;--stone:#F5F5F5;--line:#E6E6E6;
+  --cog:#19110B;--cog2:#19110B;--ox:#19110B;--rd:#19110B;--g:#19110B;--g2:#B9141B;--nv:#111;--acc:#111;--dk:#111;--soft:#F5F5F5}
 body.ax{--ser:'Outfit','BnDigits',system-ui,sans-serif;--sans:'Outfit','BnDigits',system-ui,sans-serif;color:var(--ink)}
 body.ax :focus-visible{outline-color:var(--red)}
 body.ax .cnt{background:var(--red)!important}
@@ -673,7 +673,7 @@ body.ax .pk small{font-size:13.5px;color:#666;line-height:1.55;display:block}
 body.ax .dzf .axl small,body.ax .drawer .axl small{color:#111}
 @media (max-width:760px){.ax-intro-l h2{font-size:26px!important;line-height:1.2!important;font-weight:600!important}.ax-promo-a::after{background:linear-gradient(0deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.1) 100%)!important}}
 @media (min-width:761px){html body.ax .ax-intro-r .axh-tx.wrap{padding-left:84px!important;padding-right:84px!important}.ax-intro-r .axh-ar{width:40px!important;height:40px!important;opacity:.85}.ax-intro-r .axh-l{left:16px!important}.ax-intro-r .axh-r{right:16px!important}.ax-intro-l{justify-content:space-between}}
-html body.ax .pills.only-m a{background:#1d1d1d!important;color:#fff!important;border:1px solid #333!important}html body.ax .pills.only-m a.on,html body.ax .pills.only-m a[aria-current]{background:#E31B23!important;border-color:#E31B23!important}
+html body.ax .pills.only-m a{background:#1d1d1d!important;color:#fff!important;border:1px solid #333!important}html body.ax .pills.only-m a.on,html body.ax .pills.only-m a[aria-current]{background:#19110B!important;border-color:#19110B!important}
 /* v1.4.0 studio product photos: calm cards */
 html body.ax .pc-img{background:#F3F3F1!important;border:0!important;border-radius:4px!important;overflow:hidden}
 html body.ax .pc-img img{object-fit:contain!important;background:#F3F3F1!important;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
@@ -817,3 +817,70 @@ html body.ax .ax-promo-a::after{display:none!important}
 @media(min-width:761px){html[lang] body.ax .ax-promo-t b{font-size:clamp(44px,4.6vw,88px)!important;line-height:.92!important}html body.ax main .axh .hs-s img{object-position:center 30%}}
 @media(max-width:760px){html body.ax .ax-promo-a{aspect-ratio:auto!important}html body.ax main .axh .hs-s img{object-position:center 22%}}
 
+
+/* ===== v1.7.0 MAISON: white, brown-black #19110B, Jost (Futura-like) light type, pill buttons, no red, quiet ===== */
+body.ax{--disp:'Outfit','BnDigits',sans-serif;--ivory:#F6F5F3;--hair:#E6E3DF;--k:#19110B;--sand:#F6F5F3;--red:#19110B}
+/* header: white */
+body.ax .ax-ub{background:#fff!important;color:#6d6762!important;border-bottom:1px solid var(--hair)!important}
+body.ax .ax-ub a{color:#6d6762!important}body.ax .ax-ub i,body.ax .ax-ub b{color:#6d6762!important}
+html body.ax .hdr.ax-h{background:#fff!important;color:var(--k)!important;border-bottom:1px solid var(--hair)!important}
+html body.ax .hdr-ic .ib,html body.ax .burger,html body.ax .hdr .ib{color:var(--k)!important}
+html body.ax .burger span{background:var(--k)!important}
+html body.ax .ax-sf{background:var(--ivory)!important;border:1px solid transparent!important;color:#8b857f}
+html body.ax .ax-sf input{color:var(--k)!important}
+html body.ax .ax-nav{background:#fff!important;border-top:1px solid var(--hair)!important;border-bottom:1px solid var(--hair)}
+html body.ax .ax-nav a{color:var(--k)!important;font-weight:400!important;letter-spacing:.16em!important;font-size:12.5px!important}
+html body.ax .ax-nav a.ax-sale{color:var(--k)!important}
+html body.ax .ax-lang{background:#fff!important;border-color:var(--hair)!important;border-radius:999px!important}
+html body.ax .ax-lang a{color:#8b857f!important;border-radius:999px!important}html body.ax .ax-lang a.on{background:var(--k)!important;color:#fff!important}
+html body.ax .cnt{background:var(--k)!important;border-color:#fff!important}
+@media(max-width:1000px){html body.ax .pills{background:#fff!important;border-top:1px solid var(--hair)!important;border-bottom:1px solid var(--hair)}html body.ax .pills a{background:#fff!important;border-color:var(--hair)!important;color:var(--k)!important;border-radius:999px!important;font-weight:400!important}html body.ax .pills a.on{background:var(--k)!important;color:#fff!important}}
+/* logo: wide-tracked LX over SHOES */
+html body.ax .axl{display:inline-flex!important;flex-direction:column!important;align-items:center!important;gap:5px!important;line-height:1!important}
+html body.ax .axl b,html[lang] body.ax .axl b{background:none!important;color:var(--k)!important;padding:0 0 0 .42em!important;font-family:'Outfit',sans-serif!important;font-weight:400!important;font-size:30px!important;letter-spacing:.42em!important;line-height:1!important}
+html body.ax .axl small,html[lang] body.ax .axl small{color:var(--k)!important;font-family:'Outfit',sans-serif!important;font-weight:500!important;font-size:9.5px!important;letter-spacing:.62em!important;padding:0 0 0 .62em!important;line-height:1!important;border-top:1px solid currentColor;padding-top:6px!important;margin:0!important;width:100%;text-align:center}
+html body.ax .dzf .axl b,html body.ax .dzf .axl small{color:inherit!important}
+/* hero: ivory panel, light type */
+html body.ax main .axh .hs-s,html body.ax main .axh-tx.wrap{background:var(--ivory)!important}
+html body.ax main .axh-h,html[lang] body.ax main .axh-h{font-family:var(--disp)!important;font-weight:300!important;font-size:clamp(38px,4vw,72px)!important;line-height:1.05!important;letter-spacing:.01em!important;text-transform:uppercase;color:var(--k)!important;max-width:12ch}
+html[lang] body.ax main .axh-h .bn,html[lang] body.ax main .axh-h.bn{font-weight:500!important;letter-spacing:0!important;line-height:1.25!important}
+html body.ax main .axh-k{color:#6d6762!important;font-weight:400!important;letter-spacing:.3em!important;font-size:11.5px!important}
+html body.ax main .axh-k::before{display:none!important}
+html body.ax main .axh-p{color:#4b4540!important;font-weight:400!important;font-size:16px!important;line-height:1.6!important;max-width:34ch}
+html body.ax main .axh-btn{background:var(--k)!important;color:#fff!important;border:0!important;border-radius:999px!important;font-weight:500!important;letter-spacing:.06em!important;text-transform:none!important;font-size:14px!important;padding:16px 30px!important}
+html body.ax main .axh .hs-dots button{background:rgba(25,17,11,.15)!important}
+html body.ax main .axh .hs-dots button.on i{background:var(--k)!important}
+/* the loud brand ticker goes */
+html body.ax .ax-mq{display:none!important}
+/* section heads: quiet, centred */
+html body.ax .ax-sh.ax-sh2 h2,html[lang] body.ax .ax-sh.ax-sh2 h2{font-family:var(--disp)!important;font-weight:400!important;font-size:clamp(20px,1.8vw,28px)!important;letter-spacing:.12em!important;line-height:1.25!important;color:var(--k)!important}
+html[lang] body.ax .ax-sh.ax-sh2 h2 .bn{letter-spacing:0!important;font-weight:600!important}
+html body.ax .ax-sh.ax-sh2 .ax-shop-all{color:var(--k)!important;border-bottom:1px solid var(--k)!important;font-weight:400!important;letter-spacing:.04em!important;text-transform:none!important;font-size:14px!important}
+/* brand tiles + promo */
+html body.ax .ax-bt b,html[lang] body.ax .ax-bt b{font-family:var(--disp)!important;font-weight:400!important;font-size:clamp(17px,1.4vw,22px)!important;letter-spacing:.22em!important}
+html body.ax .ax-promo-a,html body.ax .ax-promo-t.wrap{background:var(--k)!important}
+html body.ax .ax-promo-t b,html[lang] body.ax .ax-promo-t b{font-family:var(--disp)!important;font-weight:300!important;font-size:clamp(34px,3.4vw,60px)!important;line-height:1.08!important;letter-spacing:.01em!important}
+html[lang] body.ax .ax-promo-t b.bn{font-weight:500!important;line-height:1.25!important}
+html body.ax .ax-promo-t small{letter-spacing:.3em!important;font-weight:400!important;color:#bfb6ad!important}
+html body.ax .ax-promo-t small::before,html body.ax .ax-promo-t small::after{display:none!important}
+html body.ax .ax-promo-t i{background:#fff!important;color:var(--k)!important;border:0!important;border-radius:999px!important;letter-spacing:.04em!important;text-transform:none!important;font-weight:500!important}
+/* product cards: no loud badges */
+html body.ax .pc-img{background:var(--ivory)!important;border-radius:0!important}
+html body.ax .pc-bdg{display:none!important}
+html body.ax .pc-cat{color:#8b857f!important;letter-spacing:.2em!important;font-weight:400!important;font-size:10.5px!important}
+html body.ax .pc-n{font-weight:400!important;color:var(--k)!important}
+html body.ax .pc-p,html body.ax .pc-p *{color:var(--k)!important;font-weight:400!important}
+html body.ax .pc-p s,html body.ax .pc-p del{color:#a7a09a!important}
+/* top 10 numerals: thin */
+html body.ax .ax-tn,html body.ax .ax-tt:nth-child(-n+3) .ax-tn,html body.ax .ax-tt:first-child .ax-tn{font-family:var(--disp)!important;font-weight:200!important;color:var(--k)!important;-webkit-text-stroke:0!important}
+/* story, listing, buttons */
+html body.ax .ax-stx h2,html[lang] body.ax .ax-stx h2{font-family:var(--disp)!important;font-weight:300!important;letter-spacing:.01em!important;line-height:1.1!important}
+html body.ax .lh h1,html[lang] body.ax .lh h1{font-family:var(--disp)!important;font-weight:300!important;letter-spacing:.06em!important}
+html body.ax .btn,html body.ax .ax-btn{border-radius:999px!important}
+html body.ax .btn-acc{background:var(--k)!important;border-color:var(--k)!important}
+@media(min-width:1025px){html body.ax main>section{margin-top:clamp(56px,6vw,104px)}}
+@media(max-width:760px){html body.ax main .axh-h,html[lang] body.ax main .axh-h{font-size:clamp(30px,8.6vw,42px)!important}html body.ax main .axh-tx.wrap{padding:26px 20px 30px!important}html body.ax .axl b{font-size:24px!important}html body.ax .axl small{font-size:8px!important}}
+html body.ax .hdr .pills.only-m a{background:#fff!important;color:var(--k)!important;border:1px solid var(--hair)!important;border-radius:999px!important;font-weight:400!important}
+html body.ax .hdr .pills.only-m a.on,html body.ax .hdr .pills.only-m a[aria-current]{background:var(--k)!important;color:#fff!important;border-color:var(--k)!important}
+html body.ax .ax-soon{font:300 30px/1.1 'Outfit',sans-serif!important;letter-spacing:.2em;background:var(--ivory)!important;color:var(--k)!important}
+html body.ax .ax-soon::after{border:1px solid var(--hair)!important}
