@@ -1,10 +1,10 @@
-# ALEX SHOES
+# LX SHOES
 
 Premium men's sneaker shop for Bangladesh: Jordan, Nike Dunk, Air Force 1, Air Max, Adidas and New Balance.
 
 **Live demo:** https://abid2929.github.io/ALEX-SHOES/
 
-![Alex Shoes home page](media/1-home-pc.jpg)
+![LX Shoes home page](media/1-home-pc.jpg)
 
 ## What the site has
 
