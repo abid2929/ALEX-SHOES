@@ -884,3 +884,14 @@ html body.ax .hdr .pills.only-m a{background:#fff!important;color:var(--k)!impor
 html body.ax .hdr .pills.only-m a.on,html body.ax .hdr .pills.only-m a[aria-current]{background:var(--k)!important;color:#fff!important;border-color:var(--k)!important}
 html body.ax .ax-soon{font:300 30px/1.1 'Outfit',sans-serif!important;letter-spacing:.2em;background:var(--ivory)!important;color:var(--k)!important}
 html body.ax .ax-soon::after{border:1px solid var(--hair)!important}
+/* v1.7.1 banners show the WHOLE photo: photo box = photo shape (3:2), nothing cut */
+@media(min-width:761px){
+ html body.ax main .axh-in{height:calc(62vw / 1.5)!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important}
+ html body.ax main .axh .hs-s img{object-position:center center!important;object-fit:cover!important}
+ html body.ax .ax-promo-a{height:calc(62vw / 1.5)!important;max-height:none!important}
+ html body.ax .ax-promo-a picture img{object-position:center!important}
+}
+@media(max-width:760px){
+ html body.ax main .axh .hs-s img{height:auto!important;aspect-ratio:3/2!important;min-height:0!important;object-fit:cover!important;object-position:center!important}
+ html body.ax .ax-promo-a picture,html body.ax .ax-promo-a picture img{aspect-ratio:3/2!important;object-position:center!important}
+}
