@@ -1356,3 +1356,6 @@ html body.ax .flt-b,html body.ax .flt-wa{border-radius:50%!important;box-shadow:
 html body.ax .flt-wa{background:#1FAF55!important;color:#fff!important;border:0!important}
 html body.ax .flt,html body.ax .flt-w{background:transparent!important;box-shadow:none!important}
 html body.ax .pi-save,html body.ax .pi-save *{color:var(--rd)!important}
+/* v2.2.1: real-pair photos are bottom squares (shoe in view); story inset thin light frame */
+html body.ax .lx-rp img,html body.ax .rail .lx-rp img{aspect-ratio:1/1!important;object-position:50% 50%!important}
+html body.ax .ax-sp2{border:4px solid #fff!important;box-shadow:0 10px 30px rgba(0,0,0,.18)!important;outline:0!important}
