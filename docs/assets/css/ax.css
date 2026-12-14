@@ -895,3 +895,42 @@ html body.ax .ax-soon::after{border:1px solid var(--hair)!important}
  html body.ax main .axh .hs-s img{height:auto!important;aspect-ratio:3/2!important;min-height:0!important;object-fit:cover!important;object-position:center!important}
  html body.ax .ax-promo-a picture,html body.ax .ax-promo-a picture img{aspect-ratio:3/2!important;object-position:center!important}
 }
+/* v1.8.0 LV-STYLE BANNERS: big whole photo, small centred text under it, lots of white */
+html body.ax{--H:min(calc(100vh - 250px),calc(100vw / 1.5));--T:190px}
+@media(min-width:761px){
+ html body.ax main .axh{background:#fff!important}
+ html body.ax main .axh-in{height:calc(var(--H) + var(--T))!important;background:#fff!important}
+ html body.ax main .axh .hs-s{background:#fff!important}
+ html body.ax main .axh .hs-s img{left:50%!important;right:auto!important;top:0!important;transform:translateX(-50%)!important;width:calc(var(--H) * 1.5)!important;max-width:100%!important;height:var(--H)!important;object-fit:cover!important}
+ html body.ax main .axh .hs-s.on img{animation:none!important}
+ html body.ax main .axh-tx.wrap{top:var(--H)!important;bottom:auto!important;left:0!important;right:0!important;width:100%!important;height:var(--T)!important;background:#fff!important;align-items:center!important;justify-content:center!important;text-align:center!important;padding:0 20px!important;display:flex!important;flex-direction:column!important}
+ html body.ax main .axh-k{display:none!important}
+ html body.ax main .axh-h,html[lang] body.ax main .axh-h{font-size:clamp(24px,2vw,34px)!important;max-width:none!important;letter-spacing:.06em!important;margin:0 0 10px!important}
+ html body.ax main .axh-p{max-width:60ch!important;font-size:15px!important;margin:0 0 18px!important;color:#6d6762!important}
+ html body.ax main .axh-btn{background:transparent!important;color:var(--k)!important;padding:0 0 3px!important;border-radius:0!important;border-bottom:1px solid var(--k)!important;font-size:14px!important;letter-spacing:.04em!important}
+ html body.ax main .axh .hs-dots{left:50%!important;right:auto!important;transform:translateX(-50%)!important;bottom:18px!important}
+ /* promo: same idea */
+ html body.ax .ax-promo-a{display:flex!important;flex-direction:column!important;align-items:center!important;height:auto!important;background:#fff!important}
+ html body.ax .ax-promo-a picture{width:calc(var(--H) * 1.5)!important;max-width:100%!important;height:var(--H)!important;position:relative!important}
+ html body.ax .ax-promo-a picture img{width:100%!important;height:100%!important;object-fit:cover!important}
+ html body.ax .ax-promo-t.wrap{background:#fff!important;color:var(--k)!important;align-items:center!important;text-align:center!important;padding:34px 20px 10px!important;width:100%!important}
+}
+html body.ax .ax-promo-t.wrap,html body.ax .ax-promo-a{background:#fff!important}
+html body.ax .ax-promo-t b,html[lang] body.ax .ax-promo-t b{color:var(--k)!important;font-size:clamp(24px,2vw,34px)!important;letter-spacing:.06em!important}
+html body.ax .ax-promo-t small{color:#6d6762!important}
+html body.ax .ax-promo-t span,html body.ax .ax-promo-t p,html body.ax .ax-promo-t em{color:#6d6762!important}
+html body.ax .ax-promo-t i{background:transparent!important;color:var(--k)!important;border:0!important;border-bottom:1px solid var(--k)!important;border-radius:0!important;padding:0 0 3px!important}
+@media(max-width:760px){
+ html body.ax main .axh-tx.wrap{background:#fff!important;text-align:center!important;align-items:center!important;padding:22px 18px 46px!important}
+ html body.ax main .axh-k{display:none!important}
+ html body.ax main .axh-h,html[lang] body.ax main .axh-h{font-size:24px!important;letter-spacing:.06em!important;max-width:none!important}
+ html body.ax main .axh-p{font-size:14px!important;color:#6d6762!important;margin-inline:auto!important}
+ html body.ax main .axh-btn{background:transparent!important;color:var(--k)!important;padding:0 0 3px!important;border-radius:0!important;border-bottom:1px solid var(--k)!important}
+ html body.ax main .axh .hs-dots{left:50%!important;transform:translateX(-50%)!important}
+ html body.ax .ax-promo-t.wrap{text-align:center!important;align-items:center!important}
+}
+html body.ax{--H:min(calc(100vh - 340px),calc(100vw / 1.5));--T:170px}
+html body.ax .ax-promo-t small::before,html body.ax .ax-promo-t small::after,html body.ax .ax-promo-t small i{display:none!important}
+html body.ax .ax-promo-t small{border:0!important;padding-left:0!important}
+@media(min-width:761px){html body.ax main .axh .hs-dots{top:calc(var(--H) - 30px)!important;bottom:auto!important}html body.ax main .axh .hs-dots button{background:rgba(255,255,255,.55)!important}html body.ax main .axh .hs-dots button.on i{background:#fff!important}}
+@media(max-width:760px){html body.ax main .axh .hs-dots{top:calc(66.667vw - 22px)!important;bottom:auto!important}html body.ax main .axh .hs-dots button{background:rgba(255,255,255,.55)!important}html body.ax main .axh .hs-dots button.on i{background:#fff!important}html body.ax main .axh-tx.wrap{padding-bottom:30px!important}}
