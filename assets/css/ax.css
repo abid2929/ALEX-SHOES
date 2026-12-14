@@ -1114,3 +1114,245 @@ html body.ax main .axh .axh-k::before,html body.ax main .axh .axh-k::after{displ
 html body.ax main .axh .axh-k{border:0!important;padding-left:0!important}
 @media(max-width:760px){html body.ax main .axh-tx.wrap{padding:20px 20px 26px!important}html body.ax main .axh-p{margin:0 0 18px!important}}
 html body.ax .co-n,html body.ax main .co-n{background:#141210!important;color:#fff!important}
+/* =====================================================================
+   v2.2.0 "LX RETAIL" — big-brand shoe store look (owner: "like Apex / Bata").
+   White + ink, one retail red for sale / badges / hover, square 4px corners,
+   bold uppercase Jost section titles, full-width banners, service strip.
+   ===================================================================== */
+html body.ax{--rd:#D7141A;--rd2:#B30F14;--s1:#F5F5F5;--s2:#F0F0F0;--s3:#E6E6E6;--ln:#E6E6E6;--ln2:#CFCFCF;--tx:#111111;--mt:#666666;--mut:#666666;--red:#D7141A;--R:4px;--G:0px}
+html body.ax,html body.ax main{font-weight:400}
+/* utility bar: black (Apex) */
+html body.ax .ax-ub{background:#111!important;border:0!important}
+html body.ax .ax-ub,html body.ax .ax-ub a,html body.ax .ax-ub i,html body.ax .ax-ub b,html body.ax .ax-ub span,html body.ax .ax-ub p{color:#fff!important}
+html body.ax .ax-ub a:hover{color:#fff!important;text-decoration:underline}
+html body.ax .ax-ub i{background:#fff!important;opacity:.5}
+/* header: solid white */
+html body.ax .hdr.ax-h{background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:1px solid var(--ln)!important}
+html body.ax .ax-sf{background:#F3F3F3!important;border:1px solid #F3F3F3!important;border-radius:4px!important}
+html body.ax .ax-sf:focus-within{background:#fff!important;border-color:#111!important}
+html body.ax .ax-nav{border-top:1px solid var(--ln)!important}
+html body.ax .ax-nav a{color:#111!important;font-weight:600!important;letter-spacing:.06em!important;position:relative}
+html body.ax .ax-nav a::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--rd);transform:scaleX(0);transition:transform .25s}
+html body.ax .ax-nav a:hover::after,html body.ax .ax-nav a.on::after{transform:scaleX(1)}
+html body.ax .ax-nav a.ax-sale{color:var(--rd)!important}
+html body.ax .ax-lang{border-radius:4px!important;background:#F3F3F3!important}
+html body.ax .ax-lang a{border-radius:3px!important}
+html body.ax .cnt{background:var(--rd)!important;color:#fff!important;border-color:#fff!important}
+html body.ax .hdr .pills.only-m a{border-radius:4px!important;background:#fff!important;border:1px solid var(--ln2)!important;color:#111!important;font-weight:500!important}
+html body.ax .hdr .pills.only-m a.on{background:#111!important;color:#fff!important;border-color:#111!important}
+/* logo: white LX on a red block + bold SHOES */
+html body.ax .axl,html[lang] body.ax .axl{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:8px!important;border:0!important}
+html body.ax .axl::before,html body.ax .axl::after,html body.ax .axl b::after,html body.ax .axl b::before{display:none!important;content:none!important}
+html body.ax .axl b,html[lang] body.ax .axl b{background:var(--rd)!important;color:#fff!important;font-family:'Outfit',sans-serif!important;font-weight:700!important;font-size:22px!important;letter-spacing:.02em!important;line-height:1!important;padding:8px 9px 7px!important;border-radius:3px!important;border:0!important;margin:0!important}
+html body.ax .axl small,html[lang] body.ax .axl small{color:#111!important;font-family:'Outfit',sans-serif!important;font-weight:700!important;font-size:19px!important;letter-spacing:.16em!important;line-height:1!important;border:0!important;padding:0!important;margin:0!important}
+@media(max-width:760px){html body.ax .axl b{font-size:18px!important;padding:6px 7px 5px!important}html body.ax .axl small{font-size:15px!important;letter-spacing:.12em!important}}
+/* hero: full width, square, text panel left, WHOLE 3:2 photo right */
+@media(min-width:761px){
+ html body.ax main .axh{padding:0!important}
+ html body.ax main .axh-in{--PW:calc(100vw * .6);height:calc(var(--PW) / 1.5)!important;max-height:640px!important;border-radius:0!important;clip-path:none!important;background:#F4F4F4!important}
+ html body.ax main .axh .hs-s,html body.ax main .axh-tx.wrap{background:#F4F4F4!important}
+ html body.ax main .axh .hs-s img{width:min(60%,960px)!important}
+ html body.ax main .axh-tx.wrap{width:auto!important;right:min(60%,960px)!important;padding:0 clamp(32px,4.4vw,96px)!important}
+ html body.ax main .axh-h,html[lang] body.ax main .axh-h{font-size:clamp(34px,3.3vw,62px)!important;line-height:1.02!important;letter-spacing:-.01em!important;margin:0 0 18px!important}
+ html body.ax main .axh .hs-dots{left:clamp(32px,4.4vw,96px)!important}
+}
+@media(min-width:1600px){html body.ax main .axh-in{height:640px!important}}
+html body.ax main .axh-k{color:var(--rd)!important;font-weight:700!important;letter-spacing:.16em!important;font-size:12px!important}
+html body.ax main .axh .hs-s .axh-tx .axh-h,html[lang] body.ax main .axh .hs-s .axh-tx .axh-h{font-weight:700!important;text-transform:uppercase!important;color:#111!important;max-width:13ch!important}
+html[lang] body.ax main .axh .hs-s .axh-tx .axh-h.bn{font-weight:700!important;text-transform:none!important}
+html body.ax main .axh-p{color:#555!important;font-weight:400!important}
+html body.ax main .axh-btn,html body.ax .ax-promo-t i,html body.ax .ax-btn,html body.ax .btn-acc,html body.ax .btn.btn-acc,html body.ax .btn-dark{border-radius:4px!important;text-transform:uppercase;letter-spacing:.08em!important;font-weight:600!important}
+html body.ax main .axh-btn{padding:16px 34px!important;font-size:13px!important;background:#111!important}
+html body.ax main .hs-s:hover .axh-btn,html body.ax .ax-promo-a:hover .ax-promo-t i,html body.ax .ax-btn:hover,html body.ax .btn-acc:hover{background:var(--rd)!important;border-color:var(--rd)!important;color:#fff!important;transform:none}
+html body.ax main .axh .hs-dots button{border-radius:0!important}
+html body.ax main .axh .hs-dots button.on i{background:var(--rd)!important}
+@media(max-width:760px){
+ html body.ax main .axh{padding:0!important}
+ html body.ax main .axh-in{border-radius:0!important;clip-path:none!important;background:#F4F4F4!important}
+ html body.ax main .axh .hs-s,html body.ax main .axh-tx.wrap{background:#F4F4F4!important}
+ html body.ax main .axh-h,html[lang] body.ax main .axh-h{font-size:clamp(28px,8.4vw,38px)!important;line-height:1.04!important}
+ html body.ax main .axh .hs-dots{left:20px!important;top:calc(100vw / 1.5 - 18px)!important}
+}
+/* service strip (new) */
+html body.ax .lx-svc{border-bottom:1px solid var(--ln);background:#fff}
+html body.ax .lx-svc-in{display:grid;grid-template-columns:repeat(4,1fr)}
+html body.ax .lx-sv{display:flex;align-items:center;gap:14px;padding:22px clamp(10px,1.6vw,28px);justify-content:center}
+html body.ax .lx-sv+.lx-sv{border-left:1px solid var(--ln)}
+html body.ax .lx-svi{color:var(--rd);display:inline-flex;flex:none}
+html body.ax .lx-sv b{display:block;font-size:14px;font-weight:600;color:#111!important;letter-spacing:.01em;line-height:1.3}
+html body.ax .lx-sv small{display:block;font-size:12.5px;color:#666!important;line-height:1.4;margin-top:2px}
+@media(max-width:760px){html body.ax .lx-svc-in{grid-template-columns:1fr 1fr}html body.ax .lx-sv{justify-content:flex-start;padding:14px 12px;gap:10px}html body.ax .lx-sv:nth-child(3){border-left:0}html body.ax .lx-sv:nth-child(n+3){border-top:1px solid var(--ln)}html body.ax .lx-svi svg{width:20px;height:20px}html body.ax .lx-sv b{font-size:13px}html body.ax .lx-sv small{font-size:11.5px}}
+/* section heads: bold uppercase left, plain VIEW ALL link right */
+html body.ax .ax-sh.ax-sh2{align-items:flex-end!important;border-bottom:0!important;margin-bottom:clamp(18px,1.8vw,28px)!important}
+html body.ax .ax-sh.ax-sh2 h2,html[lang] body.ax .ax-sh.ax-sh2 h2{font-weight:700!important;font-size:clamp(21px,1.75vw,30px)!important;letter-spacing:.03em!important;text-transform:uppercase!important;color:#111!important;line-height:1.15!important}
+html[lang] body.ax .ax-sh.ax-sh2 h2 .bn,html[lang] body.ax .ax-sh.ax-sh2 h2.bn{font-weight:700!important;letter-spacing:0!important}
+html body.ax .ax-sh.ax-sh2 .ax-shop-all{border:0!important;border-radius:0!important;padding:0 0 3px!important;font-weight:600!important;font-size:13px!important;letter-spacing:.06em!important;text-transform:uppercase;border-bottom:2px solid #111!important;background:transparent!important;color:#111!important}
+html body.ax .ax-sh.ax-sh2 .ax-shop-all:hover{color:var(--rd)!important;border-color:var(--rd)!important;background:transparent!important}
+html body.ax main>section+section{margin-top:clamp(48px,4.6vw,84px)}
+html body.ax main>.lx-svc+section{margin-top:clamp(40px,3.6vw,64px)!important}
+/* category squares */
+html body.ax .ax-tc .ax-tr,html body.ax .ax-tc .ax-tr img,html body.ax .ax-tc img{border-radius:4px!important}
+html body.ax .ax-tc .ax-tr{background:#F4F4F4!important;overflow:hidden}
+html body.ax .ax-tc img{transition:transform .5s}
+html body.ax .ax-tc:hover img{transform:scale(1.05)}
+html body.ax .ax-tc b,html[lang] body.ax .ax-tc b{font-weight:600!important;font-size:15px!important;color:#111!important}
+html body.ax .ax-tc:hover b{color:var(--rd)!important}
+/* brand tiles */
+html body.ax .ax-bt{border-radius:4px!important}
+html body.ax .ax-bt b,html[lang] body.ax .ax-bt b{font-weight:700!important;text-transform:uppercase!important;letter-spacing:.02em!important;font-size:clamp(20px,1.7vw,30px)!important}
+/* promo: full width band, square, big red number */
+@media(min-width:761px){
+ html body.ax .ax-promo{padding:0!important}
+ html body.ax .ax-promo-a{border-radius:0!important;clip-path:none!important;height:calc(100vw * .6 / 1.5)!important;max-height:640px!important;grid-template-columns:min(60%,960px) 1fr!important;background:#F4F4F4!important}
+}
+@media(min-width:1600px){html body.ax .ax-promo-a{height:640px!important}}
+@media(max-width:760px){html body.ax .ax-promo{padding:0!important}html body.ax .ax-promo-a{border-radius:0!important;clip-path:none!important}}
+html body.ax .ax-promo-a,html body.ax .ax-promo-t.wrap{background:#F4F4F4!important}
+html body.ax .ax-promo-t small{color:var(--rd)!important;font-weight:700!important;letter-spacing:.16em!important}
+html body.ax .ax-promo-t b,html[lang] body.ax .ax-promo-t b{font-weight:700!important;text-transform:uppercase!important;color:var(--rd)!important;letter-spacing:-.01em!important;font-size:clamp(34px,3.6vw,68px)!important}
+html[lang] body.ax .ax-promo-t b.bn{text-transform:none!important}
+html body.ax .ax-promo-t span{color:#444!important;font-weight:500!important}
+html body.ax .ax-promo-t i{background:#111!important;padding:15px 30px!important;font-size:13px!important}
+/* product cards: Bata style */
+html body.ax .pc{background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;transform:none!important}
+html body.ax .pc:hover{transform:none!important}
+html body.ax .pc-img{background:#F4F4F4!important;border-radius:4px!important;position:relative}
+html body.ax .pc-img img{transition:transform .5s ease!important}
+html body.ax .pc:hover .pc-img img{transform:scale(1.04)}
+html body.ax .pc-b,html body.ax .pc-f{padding-inline:2px!important}
+html body.ax .pc-b{padding-top:12px!important}
+html body.ax .pc-cat{color:#888!important;font-weight:600!important;letter-spacing:.1em!important;font-size:11px!important;text-transform:uppercase}
+html body.ax .pc-n,html body.ax .pc-n a{color:#111!important;font-weight:500!important;font-size:15px!important;line-height:1.35!important}
+html body.ax .pc:hover .pc-n a{text-decoration:underline;text-underline-offset:3px}
+html body.ax .pc-p b{font-weight:700!important;font-size:16px!important;color:#111!important}
+html body.ax .pc-p:has(s) b{color:var(--rd)!important}
+html body.ax .pc-p s{color:#999!important;font-weight:400!important}
+html body.ax .pc-off,html body.ax .pc-sv{display:none!important}
+html body.ax .pc-bdg{display:flex!important;position:absolute;top:10px;left:10px;gap:6px;z-index:2;flex-wrap:wrap}
+html body.ax .pc-bdg .bd{display:none!important}
+html body.ax .pc-bdg .bd.bd-off{display:inline-block!important;background:var(--rd)!important;color:#fff!important;border:0!important;border-radius:3px!important;font-size:12px!important;font-weight:700!important;padding:4px 7px!important;font-style:normal;line-height:1.2}
+html body.ax .pc-wl{background:#fff!important;border:0!important;border-radius:50%!important;box-shadow:0 1px 4px rgba(0,0,0,.08);backdrop-filter:none!important}
+html body.ax .pc-wl:hover,html body.ax .pc-wl.on{color:var(--rd)!important}
+html body.ax .pc-sz button,html body.ax .pc-sz a{border-radius:3px!important;background:#fff!important}
+html body.ax .pc-sz button:hover{background:#111!important;color:#fff!important}
+html body.ax .ax-ar{border-radius:4px!important;background:#fff!important;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+html body.ax .ax-ar:hover{background:#111!important;color:#fff!important}
+/* promo cards, top 10, stores, story */
+html body.ax .ax-pc,html body.ax .ax-pci,html body.ax .ax-pcb{border-radius:4px!important}
+html body.ax .ax-pcb{background:#fff!important}
+html body.ax .ax-pcb b{font-weight:700!important;text-transform:uppercase;letter-spacing:.02em}
+html body.ax .ax-pcb i{color:var(--rd)!important;font-weight:600}
+html body.ax .ax-tn,html body.ax .ax-tt .ax-tn,html body.ax .ax-tt:nth-child(-n+3) .ax-tn,html body.ax .ax-tt:first-child .ax-tn{color:#111!important;-webkit-text-stroke:0!important;font-weight:700!important}
+html body.ax .ax-tt:nth-child(-n+3) .ax-tn{color:var(--rd)!important}
+html body.ax .ax-ti{border-radius:4px!important;background:#F4F4F4!important;overflow:hidden}
+html body.ax .ax-tb b{font-weight:500!important;color:#111!important}
+html body.ax .ax-tb em{font-weight:700!important;color:#111!important;font-style:normal}
+html body.ax .ax-sc{border-radius:4px!important;background:#fff!important;border:1px solid var(--ln)!important}
+html body.ax .ax-soon{background:#F4F4F4!important}
+html body.ax .ax-story{margin-inline:0!important;border-radius:0!important;background:#F4F4F4!important}
+html body.ax .ax-stx h2,html[lang] body.ax .ax-stx h2{font-weight:700!important;text-transform:uppercase!important;letter-spacing:.01em!important;font-size:clamp(30px,2.8vw,50px)!important}
+html[lang] body.ax .ax-stx h2.bn,html[lang] body.ax .ax-stx h2 .bn{text-transform:none!important}
+html body.ax .ax-facts li svg{color:var(--rd)!important}
+html body.ax .ax-rc{border-radius:4px!important;background:#fff!important}
+/* footer: light grey, bold uppercase heads */
+html body.ax .dzf{background:#F4F4F4!important;border-top:0!important}
+html body.ax .dzf h4,html[lang] body.ax .dzf h4{font-weight:700!important;letter-spacing:.08em!important;text-transform:uppercase;color:#111!important}
+html body.ax .dzf a{color:#555!important}html body.ax .dzf a:hover{color:var(--rd)!important}
+html body.ax .dzf input{background:#fff!important;border-radius:4px 0 0 4px!important}
+html body.ax .dzf button{border-radius:0 4px 4px 0!important;background:#111!important;color:#fff!important}
+html body.ax .dzf button:hover{background:var(--rd)!important}
+html body.ax .dzf-so a{border-radius:4px!important;background:#fff!important}
+/* everywhere: square corners, red hover */
+html body.ax .btn,html body.ax .btn-line,html body.ax .chip,html body.ax .szs button,html body.ax .pi-sz button,html body.ax .sz,html body.ax .qty,html body.ax label.opt,html body.ax .pi-clr span,html body.ax input,html body.ax select,html body.ax textarea,html body.ax .gal-main,html body.ax figure.gm,html body.ax .gal-th button,html body.ax .gal-th img,html body.ax aside.sum,html body.ax .co-f,html body.ax .co-sum,html body.ax .trk-card,html body.ax .trk-help,html body.ax .ab-c,html body.ax .flt-side,html body.ax .pi-perks,html body.ax .pdx-b,html body.ax .sticky-buy .btn{border-radius:4px!important}
+html body.ax input,html body.ax select,html body.ax textarea{background:#fff!important;border:1px solid var(--ln2)!important}
+html body.ax input:focus,html body.ax select:focus,html body.ax textarea:focus{border-color:#111!important;outline:0}
+html body.ax .btn-line:hover{border-color:#111!important}
+html body.ax .chip.on,html body.ax .szs button.on,html body.ax .pi-sz button.on,html body.ax .sz.on{background:#111!important;color:#fff!important;border-color:#111!important}
+html body.ax .chip,html body.ax .szs button,html body.ax .pi-sz button,html body.ax .sz{background:#fff!important}
+html body.ax .szs button:hover,html body.ax .pi-sz button:hover{border-color:#111!important}
+html body.ax .lh,html body.ax .lh5{background:#F4F4F4!important;border:0!important}
+html body.ax .lh h1,html[lang] body.ax .lh h1{font-weight:700!important;text-transform:uppercase!important;letter-spacing:.02em!important}
+html[lang] body.ax .lh h1.bn,html[lang] body.ax .lh h1 .bn{text-transform:none!important}
+html body.ax .tbar a.on,html body.ax .tbar a.on *{color:var(--rd)!important}
+html body.ax .tbar{background:#fff!important;backdrop-filter:none!important}
+/* product page: Bata-like price + type */
+html body.ax .pi-name,html body.ax .pi h1,html[lang] body.ax .pi h1{font-weight:600!important;text-transform:none!important;letter-spacing:0!important;color:#111!important}
+html body.ax .pi-pr b,html body.ax .pi-price b{font-weight:700!important}
+html body.ax .pi-pr:has(s) b,html body.ax .pi-price:has(s) b{color:var(--rd)!important}
+html body.ax .ax-sf input,html body.ax .ax-sf input:focus{border:0!important;background:transparent!important;border-radius:0!important}
+html body.ax main>.lx-svc,html body.ax main>section.lx-svc{margin-top:0!important}
+html body.ax .dzf{border-top:1px solid #E2E2E2!important}
+html body.ax .ax-soon,html body.ax .ax-soon *{font-weight:700!important;color:#111!important}
+html body.ax .ax-bt .ax-bl{color:#fff!important;border-color:var(--rd)!important}
+@media(max-width:760px){html body.ax main .axh-tx.wrap{padding:20px 20px 24px!important}html body.ax main .axh-k{margin:0 0 10px!important}html body.ax main .axh-h,html[lang] body.ax main .axh-h{margin:0 0 10px!important}html body.ax main .axh-p{margin:0 0 18px!important;line-height:1.5!important;font-size:14.5px!important}html body.ax main .axh-btn{padding:13px 26px!important}html body.ax .axl small{letter-spacing:.08em!important}}
+html body.ax .ax-sh.ax-sh2,html body.ax .ax-sh.ax-sh2 .ax-sh-t,html body.ax .ax-sh.ax-sh2 h2{text-align:left!important;justify-content:space-between!important}
+@media(max-width:760px){html body.ax .ax-soon,html body.ax .ax-soon *{font-size:20px!important;letter-spacing:.12em!important}html body.ax .ax-sh.ax-sh2 h2,html[lang] body.ax .ax-sh.ax-sh2 h2{font-size:20px!important}}
+html body.ax .bd.bd-off,html body.ax .gal-off{background:var(--rd)!important;color:#fff!important;border:0!important;border-radius:3px!important;font-weight:700!important}
+html body.ax .lh h1,html[lang] body.ax .lh h1{font-size:clamp(30px,3vw,48px)!important}
+/* ===== v2.2.0 REAL LX BRAND: client logo (black + gold, crown), gold replaces red, real showroom ===== */
+html body.ax{--rd:#8C6A1C;--rd2:#6F5315;--gold:#C9A13B;--gold2:#E3BF62}
+html body.ax .ax-ub{background:#0E0E0E!important}
+html body.ax .ax-ub a:hover{color:var(--gold2)!important}
+html body.ax .ax-ub i{background:var(--gold)!important;opacity:1}
+html body.ax .logo img{height:62px!important;width:auto!important;max-width:none!important;display:block}
+html body.ax .hdr .logo{padding:4px 0}
+@media(max-width:760px){html body.ax .hdr .logo img{height:46px!important}}
+html body.ax .dzf .logo img,html body.ax .dzf-lg img{height:84px!important}
+html body.ax .drawer .logo img,html body.ax .dr-h .logo img{height:44px!important}
+html body.ax .cnt{background:var(--gold)!important;color:#111!important}
+html body.ax .pc-bdg .bd.bd-off,html body.ax .bd.bd-off,html body.ax .gal-off{background:#111!important;color:var(--gold2)!important}
+html body.ax .ax-nav a::after{background:var(--gold)!important}
+html body.ax main .axh .hs-dots button.on i{background:var(--gold)!important}
+html body.ax main .axh-k{color:var(--rd)!important}
+html body.ax .ax-promo-t b{color:#111!important}
+html body.ax .ax-tt:nth-child(-n+3) .ax-tn{color:var(--gold)!important}
+html body.ax .lx-svi{color:var(--gold)!important}
+html body.ax main .hs-s:hover .axh-btn,html body.ax .ax-promo-a:hover .ax-promo-t i,html body.ax .ax-btn:hover,html body.ax .btn-acc:hover{background:#000!important;color:var(--gold2)!important;border-color:#000!important}
+html body.ax .tbar a.on,html body.ax .tbar a.on *{color:var(--rd)!important}
+/* WhatsApp buttons (BD shoppers order here) */
+html body.ax .btn.lx-wa,html body.ax a.lx-wa{background:#1FAF55!important;color:#fff!important;border:0!important;border-radius:4px!important;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600!important;text-transform:none;letter-spacing:.01em!important}
+html body.ax .btn.lx-wa:hover{background:#168D44!important}
+html body.ax .lx-wa-pdp{width:100%;margin-top:10px;min-height:52px}
+/* real photos rail */
+html body.ax .lx-rr .rail-in{gap:14px!important}
+html body.ax .lx-rp{position:relative;flex:0 0 clamp(220px,19vw,300px);display:block;border-radius:4px;overflow:hidden;background:#F4F4F4;scroll-snap-align:start}
+html body.ax .lx-rp img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .5s}
+html body.ax .lx-rp:hover img{transform:scale(1.04)}
+html body.ax .lx-rp span{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(255,255,255,.94);color:#111!important;font-size:13px;font-weight:600;border-radius:4px;padding:9px 10px;display:flex;align-items:center;justify-content:center;gap:6px}
+html body.ax .lx-rp span svg{color:#1FAF55}
+@media(max-width:760px){html body.ax .lx-rp{flex-basis:62vw}}
+/* showroom block */
+html body.ax .lx-show{background:#0E0E0E!important;color:#fff;padding:0!important}
+html body.ax .lx-show-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:stretch;padding:0!important}
+html body.ax .lx-show-p{min-height:100%}
+html body.ax .lx-show-p img{display:block;width:100%;height:100%;max-height:760px;object-fit:cover;object-position:50% 40%}
+html body.ax .lx-show-t{padding:clamp(32px,5vw,96px) clamp(24px,5vw,96px);display:flex;flex-direction:column;justify-content:center}
+html body.ax .lx-show .lx-show-k{color:var(--gold2)!important;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin:0 0 14px}
+html body.ax .lx-show h2,html[lang] body.ax .lx-show h2{color:#fff!important;font-weight:700!important;text-transform:uppercase;font-size:clamp(28px,2.8vw,48px)!important;line-height:1.05;margin:0 0 16px;letter-spacing:.01em}
+html body.ax .lx-show .lx-show-s{color:#BDBDBD!important;font-size:15.5px;line-height:1.65;max-width:46ch;margin:0 0 26px}
+html body.ax .lx-show ul{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:14px}
+html body.ax .lx-show li{display:flex;gap:12px;align-items:flex-start;color:#fff!important;font-size:15px;line-height:1.5}
+html body.ax .lx-show li *{color:#fff!important}
+html body.ax .lx-show li svg{color:var(--gold2)!important;flex:none;margin-top:2px}
+html body.ax .lx-show-b{display:flex;gap:10px;flex-wrap:wrap}
+html body.ax .lx-show-b .btn{min-height:50px;padding:0 24px;display:inline-flex;align-items:center;gap:8px}
+html body.ax .lx-show-b .btn-line{background:transparent!important;color:#fff!important;border:1px solid rgba(255,255,255,.4)!important}
+html body.ax .lx-show-b .btn-line:hover{border-color:var(--gold2)!important;color:var(--gold2)!important}
+html body.ax .lx-show-b .btn-line *{color:inherit!important}
+@media(max-width:760px){html body.ax .lx-show-in{grid-template-columns:1fr}html body.ax .lx-show-p img{max-height:none;aspect-ratio:4/5}html body.ax .lx-show-b .btn{flex:1 1 140px;justify-content:center}}
+html body.ax main>.lx-show+section,html body.ax main>.lx-show+.ax-story{margin-top:0!important}
+html body.ax .hdr .logo img{height:78px!important}
+@media(max-width:760px){html body.ax .hdr .logo img{height:50px!important}}
+html body.ax .lx-rp img,html body.ax .rail .lx-rp img{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:4/5!important;object-fit:cover!important;object-position:50% 70%!important}
+html body.ax .lx-rr .rail-in>.lx-rp{flex:0 0 clamp(220px,19vw,300px)!important;width:auto!important}
+@media(max-width:760px){html body.ax .lx-rr .rail-in>.lx-rp{flex-basis:62vw!important}}
+html body.ax .lx-show-in.wrap{max-width:none!important;width:100%!important;margin:0!important}
+html body.ax .ax-sp1{object-position:50% 72%!important}
+html body.ax .hdr .logo img{height:70px!important}
+@media(min-width:761px){html body.ax .hdr-in.ax-hm{min-height:90px!important;height:auto!important;padding-top:6px!important;padding-bottom:6px!important}}
+@media(max-width:760px){html body.ax .hdr .logo img{height:48px!important}}
+html body.ax .lx-rp span{white-space:nowrap;font-size:12.5px}
+html body.ax .flt-b,html body.ax .flt-wa{border-radius:50%!important;box-shadow:0 6px 18px rgba(0,0,0,.18)!important;overflow:hidden}
+html body.ax .flt-wa{background:#1FAF55!important;color:#fff!important;border:0!important}
+html body.ax .flt,html body.ax .flt-w{background:transparent!important;box-shadow:none!important}
+html body.ax .pi-save,html body.ax .pi-save *{color:var(--rd)!important}
