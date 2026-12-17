@@ -1402,3 +1402,26 @@ html body.ax .lx-bl a{flex:0 0 auto;padding:10px 14px;font-size:12.5px}
 html body.ax .lx-bh h3{font-size:18px}
 html body.ax .lx-bk{padding:20px 0 24px}
 }
+
+/* ===== v2.3.1: wider PC layout (owner: "2 pashe beshi faka") ===== */
+:root{--wrap:min(1800px,95vw)}
+html body.ax{--wrap:min(1800px,95vw)}
+@media(min-width:1001px){html body.ax .wrap{padding:0 clamp(16px,1.2vw,28px)!important}}
+/* v2.3.1: 5 per row on wide PC; calmer section rhythm; contained showroom band */
+html body.ax .lx-jlg>*:nth-child(n+9),html body.ax .lx-bbg>*:nth-child(n+5){display:none!important}
+@media(min-width:1500px){
+ html body.ax .lx-g4{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:32px 22px!important}
+ html body.ax .lx-jlg>*:nth-child(n+9),html body.ax .lx-bbg>*:nth-child(n+5){display:block!important}
+}
+@media(min-width:1001px){
+ html body.ax main>.ax-s:not(.ax-top){margin-top:56px!important;padding-top:56px!important}
+ html body.ax main>.ax-promo,html body.ax main>.ax-brands{margin-top:56px!important}
+ html body.ax main>.lx-svc{margin-top:36px!important;border-top:1px solid var(--ln)}
+ html body.ax .lx-show{max-width:var(--wrap);margin-left:auto!important;margin-right:auto!important;border-radius:6px;overflow:hidden}
+}
+@media(min-width:1001px){
+ html body.ax main>section.lx-svc{margin-top:36px!important;border-top:1px solid var(--ln)}
+ html body.ax main>section.ax-s.lx-show{padding-top:0!important}
+}
+html body.ax .lx-show .wrap.lx-show-in,html body.ax .lx-show .lx-show-in{padding:0!important;max-width:none!important}
+html body.ax main>.lh{margin-top:0!important}
