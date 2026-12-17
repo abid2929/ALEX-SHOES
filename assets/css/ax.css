@@ -1404,8 +1404,8 @@ html body.ax .lx-bk{padding:20px 0 24px}
 }
 
 /* ===== v2.3.1: wider PC layout (owner: "2 pashe beshi faka") ===== */
-:root{--wrap:min(1800px,95vw)}
-html body.ax{--wrap:min(1800px,95vw)}
+:root{--wrap:min(1640px,92vw)}
+html body.ax{--wrap:min(1640px,92vw)}
 @media(min-width:1001px){html body.ax .wrap{padding:0 clamp(16px,1.2vw,28px)!important}}
 /* v2.3.1: 5 per row on wide PC; calmer section rhythm; contained showroom band */
 html body.ax .lx-jlg>*:nth-child(n+9),html body.ax .lx-bbg>*:nth-child(n+5){display:none!important}
